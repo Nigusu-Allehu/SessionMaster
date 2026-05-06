@@ -81,3 +81,4 @@ N:\MyMcp\SessionMaster\SessionMaster\obj\Release\net9.0\refint\SessionMaster.dll
 N:\MyMcp\SessionMaster\SessionMaster\obj\Release\net9.0\SessionMaster.pdb
 N:\MyMcp\SessionMaster\SessionMaster\obj\Release\net9.0\SessionMaster.genruntimeconfig.cache
 N:\MyMcp\SessionMaster\SessionMaster\obj\Release\net9.0\ref\SessionMaster.dll
+N:\MyMcp\SessionMaster\SessionMaster\obj\Release\net9.0\SessionMaster.sourcelink.json

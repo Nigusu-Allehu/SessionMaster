@@ -14,7 +14,7 @@
       <packageType name="DotnetTool" />
       <packageType name="McpServer" />
     </packageTypes>
-    <repository type="git" url="https://github.com/Nigusu-Allehu/SessionMaster" />
+    <repository type="git" url="https://github.com/Nigusu-Allehu/SessionMaster" commit="727c4e26f160f30d877b9fa1d87dd9139696bafd" />
   </metadata>
   <files>
     <file src="N:\MyMcp\SessionMaster\SessionMaster\obj\Release\net9.0\DotnetToolSettings.xml" target="tools\net9.0\any\DotnetToolSettings.xml" />

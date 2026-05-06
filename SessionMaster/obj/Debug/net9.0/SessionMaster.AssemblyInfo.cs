@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyDescriptionAttribute("MCP server for managing GitHub Copilot CLI session history.")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+727c4e26f160f30d877b9fa1d87dd9139696bafd")]
 [assembly: System.Reflection.AssemblyProductAttribute("SessionMaster")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SessionMaster")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

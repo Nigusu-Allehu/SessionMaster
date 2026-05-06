@@ -1,6 +1,24 @@
 {
-  "name": "SessionMaster",
-  "displayName": "Session Master",
-  "version": "0.1.0",
-  "description": "Manage GitHub Copilot CLI session history — list, search, resume, merge, clean, and inject session context."
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.nigusu-allehu/sessionmaster",
+  "title": "Session Master",
+  "version": "1.0.0",
+  "description": "Manage GitHub Copilot CLI session history — list, search, resume, merge, clean, and inject session context.",
+  "packages": [
+    {
+      "registryType": "nuget",
+      "registryBaseUrl": "https://api.nuget.org/v3/index.json",
+      "identifier": "SessionMaster",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [],
+      "environmentVariables": []
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Nigusu-Allehu/SessionMaster",
+    "source": "github"
+  }
 }
