@@ -1,0 +1,6 @@
+{
+  "name": "SessionMaster",
+  "displayName": "Session Master",
+  "version": "0.1.0",
+  "description": "Manage GitHub Copilot CLI session history — list, search, resume, merge, clean, and inject session context."
+}
